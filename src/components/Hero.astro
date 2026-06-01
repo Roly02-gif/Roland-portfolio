@@ -1,0 +1,130 @@
+---
+// Aucune props nécessaire, tout est statique
+---
+
+<section id="hero">
+    <div class="container hero-container">
+        <div class="hero-content reveal">
+            <p class="hero-badge">👋 Développeur Fullstack</p>
+            <h1>Roland <span class="highlight">Koffi</span></h1>
+            <p class="hero-sub">
+                Ingénieur Systèmes d’Information · ESIR / INPHB
+            </p>
+            <p class="hero-desc">
+                Je construis des applications web robustes, du backend à
+                l’interface. Actuellement en alternance chez <strong
+                    >Orange Business</strong
+                >.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn-primary">Voir mes projets →</a>
+                <a href="/cv.pdf" download class="btn-secondary"
+                    >Télécharger CV</a
+                >
+            </div>
+        </div>
+        <div class="hero-stats reveal">
+            <div><span>1+</span> année d'expérience</div>
+            <div><span>6</span> projets majeurs</div>
+            <div><span>2</span> diplômes ingénieur</div>
+        </div>
+    </div>
+</section>
+
+<style>
+    #hero {
+        min-height: 90vh;
+        display: flex;
+        align-items: center;
+    }
+    .hero-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+    .hero-content {
+        flex: 1;
+        min-width: 260px;
+    }
+    .hero-badge {
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 0.05em;
+        color: var(--accent);
+        margin-bottom: 1rem;
+    }
+    h1 {
+        font-size: 3.5rem;
+        margin-bottom: 0.5rem;
+    }
+    .highlight {
+        background: linear-gradient(135deg, var(--accent), #3b82f6);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+    }
+    .hero-sub {
+        font-size: 1.2rem;
+        color: var(--text-light);
+        margin-bottom: 1rem;
+    }
+    .hero-desc {
+        color: var(--text-light);
+        max-width: 450px;
+        margin-bottom: 2rem;
+    }
+    .hero-buttons {
+        display: flex;
+        gap: 1rem;
+        flex-wrap: wrap;
+    }
+    .btn-primary {
+        background: var(--accent);
+        color: white;
+        padding: 0.7rem 1.5rem;
+        border-radius: 40px;
+        font-weight: 500;
+        display: inline-block;
+    }
+    .btn-primary:hover {
+        background: var(--accent-hover);
+        color: white;
+    }
+    .btn-secondary {
+        border: 1px solid var(--border);
+        padding: 0.7rem 1.5rem;
+        border-radius: 40px;
+        font-weight: 500;
+    }
+    .hero-stats {
+        flex: 0 0 auto;
+        display: flex;
+        gap: 2rem;
+        background: white;
+        padding: 1.5rem 2rem;
+        border-radius: 24px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+        border: 1px solid var(--border);
+    }
+    .hero-stats div span {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--accent);
+        display: block;
+    }
+    @media (max-width: 700px) {
+        .hero-container {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+        .hero-stats {
+            width: 100%;
+            justify-content: space-between;
+        }
+        h1 {
+            font-size: 2.5rem;
+        }
+    }
+</style>

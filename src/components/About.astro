@@ -1,0 +1,90 @@
+---
+// Section À propos
+---
+
+<section id="about">
+    <div class="container">
+        <h2 class="reveal">À propos</h2>
+        <div class="about-grid">
+            <div class="about-text reveal">
+                <p>
+                    Je suis <strong>Roland Koffi</strong>, ingénieur en systèmes
+                    d’information, diplômé en double cursus de l’<strong
+                        >ESIR Rennes</strong
+                    > et de l’<strong>INPHB</strong> (Côte d’Ivoire).
+                </p>
+                <p>
+                    Passionné par le développement web, j’aime créer des
+                    applications complètes, bien testées et maintenables. Mon
+                    expérience chez <strong>Orange Business</strong> m’a permis de
+                    travailler en équipe Agile, avec Docker, CI/CD et des architectures
+                    REST.
+                </p>
+                <p>
+                    📍 Mobile sur toute la France · Permis B <br />
+                    🏐 Vice‑champion de volley INPHB 2023 <br />
+                    📫 <a href="mailto:rolandkoffi170@gmail.com"
+                        >rolandkoffi170@gmail.com</a
+                    >
+                </p>
+                <div class="social-links">
+                    <a href="https://github.com/Roly02-gif" target="_blank"
+                        >GitHub</a
+                    >
+                    <a
+                        href="https://www.linkedin.com/in/roland-koffi-swe"
+                        target="_blank">LinkedIn</a
+                    >
+                </div>
+            </div>
+            <div class="about-visual reveal">
+                <div class="code-ornament">{"{ }"}</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .about-grid {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 3rem;
+        align-items: center;
+    }
+    .about-text p {
+        margin-bottom: 1rem;
+        color: var(--text-light);
+    }
+    .social-links {
+        margin-top: 1.5rem;
+        display: flex;
+        gap: 1.5rem;
+    }
+    .social-links a {
+        font-weight: 500;
+    }
+    .about-visual {
+        font-size: 6rem;
+        font-family: var(--font-mono);
+        color: var(--border);
+        background: #f0f0f0;
+        width: 180px;
+        height: 180px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 32px;
+    }
+    @media (max-width: 700px) {
+        .about-grid {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+        .about-visual {
+            width: 120px;
+            height: 120px;
+            font-size: 3rem;
+            margin: 0 auto;
+        }
+    }
+</style>

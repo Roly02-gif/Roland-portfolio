@@ -1,0 +1,84 @@
+---
+// Liste des compétences
+const skills = [
+    {
+        category: "Backend",
+        items: ["Python", "Django", "DRF", "NestJS", "REST APIs"],
+    },
+    {
+        category: "Frontend",
+        items: ["JavaScript", "Angular", "TypeScript", "HTML/CSS"],
+    },
+    { category: "Base de données", items: ["PostgreSQL", "ORM Django", "SQL"] },
+    {
+        category: "DevOps & Outils",
+        items: ["Docker", "GitLab CI/CD", "Git", "Postman"],
+    },
+    {
+        category: "Architecture",
+        items: ["Microservices", "RabbitMQ", "Agile", "Tests"],
+    },
+    {
+        category: "En apprentissage",
+        items: ["Rust", "Java", "Cloud", "Machine Learning"],
+    },
+];
+---
+
+<section id="skills">
+    <div class="container">
+        <h2 class="reveal">Compétences</h2>
+        <div class="skills-grid">
+            {
+                skills.map((skill, idx) => (
+                    <div
+                        class="skill-card reveal"
+                        style:set={`animation-delay: ${0.1 * idx}s`}
+                    >
+                        <h3>{skill.category}</h3>
+                        <ul>
+                            {skill.items.map((item) => (
+                                <li>{item}</li>
+                            ))}
+                        </ul>
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>
+
+<style>
+    .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+    }
+    .skill-card {
+        background: white;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 1.5rem;
+        transition: box-shadow 0.2s;
+    }
+    .skill-card:hover {
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.03);
+    }
+    .skill-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.75rem;
+    }
+    .skill-card ul {
+        list-style: none;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+    .skill-card li {
+        background: #f0f0f0;
+        padding: 0.2rem 0.8rem;
+        border-radius: 40px;
+        font-size: 0.8rem;
+        color: var(--text);
+    }
+</style>

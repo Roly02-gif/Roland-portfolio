@@ -1,0 +1,81 @@
+---
+// Section contact et formation
+---
+
+<section id="contact">
+    <div class="container contact-grid">
+        <div class="contact-left reveal">
+            <h2>Contact</h2>
+            <p>
+                Disponible pour des opportunités en CDI, alternance ou
+                freelance.
+            </p>
+            <ul class="contact-list">
+                <li>
+                    📧 <a href="mailto:rolandkoffi170@gmail.com"
+                        >rolandkoffi170@gmail.com</a>
+                </li>
+                <li>📞 <a href="tel:+33767348154">+33 7 67 34 81 54</a></li>
+                <li>
+                    🔗 <a href="https://www.linkedin.com/in/roland-koffi-swe"
+                        >LinkedIn</a>
+                </li>
+                <li>🐙 <a href="https://github.com/Roly02-gif">GitHub</a></li>
+            </ul>
+        </div>
+        <div class="contact-right reveal">
+            <h2>Formation</h2>
+            <div class="edu-item">
+                <span class="edu-date">2023 – 2025</span>
+                <h3>ESIR · Rennes</h3>
+                <p>
+                    Ingénieur informatique – Systèmes d’Information (double
+                    diplôme INPHB)
+                </p>
+            </div>
+            <div class="edu-item">
+                <span class="edu-date">2021 – 2025</span>
+                <h3>INPHB · Côte d’Ivoire</h3>
+                <p>Ingénieur STIC & Classes préparatoires MPSI/MP</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<style>
+    .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 3rem;
+    }
+    .contact-list {
+        list-style: none;
+        margin-top: 1rem;
+    }
+    .contact-list li {
+        margin-bottom: 0.8rem;
+    }
+    .edu-item {
+        margin-bottom: 1.5rem;
+    }
+    .edu-date {
+        font-size: 0.8rem;
+        color: var(--accent);
+        font-weight: 500;
+        text-transform: uppercase;
+    }
+    .edu-item h3 {
+        font-size: 1.1rem;
+        margin: 0.2rem 0 0.2rem;
+    }
+    .edu-item p {
+        color: var(--text-light);
+        font-size: 0.9rem;
+    }
+    @media (max-width: 700px) {
+        .contact-grid {
+            grid-template-columns: 1fr;
+            gap: 2rem;
+        }
+    }
+</style>

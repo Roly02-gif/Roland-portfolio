@@ -1,0 +1,110 @@
+---
+// Projets
+interface Project {
+    title: string;
+    description: string;
+    tags: string[];
+    link: string;
+}
+
+const projects: Project[] = [
+    {
+        title: "Distributed Multiplayer Game",
+        description:
+            "Jeu multijoueur pair-à-pair avec synchronisation temps réel (Rust/Python).",
+        tags: ["Rust", "Python", "P2P"],
+        link: "https://github.com/Roly02-gif/Distributed-Multiplayer-Game",
+    },
+    {
+        title: "API REST E‑Commerce",
+        description:
+            "API complète avec JWT, gestion des rôles, commandes et paiements.",
+        tags: ["Django REST", "JWT", "PostgreSQL"],
+        link: "https://github.com/Roly02-gif",
+    },
+    {
+        title: "Plateforme Académique",
+        description: "Gestion multi‑profils avec dashboards analytiques.",
+        tags: ["Django", "PostgreSQL"],
+        link: "https://github.com/Roly02-gif",
+    },
+    {
+        title: "Microservices Associations",
+        description: "Architecture microservices avec RabbitMQ et Docker.",
+        tags: ["NestJS", "Angular", "Docker"],
+        link: "https://github.com/Roly02-gif",
+    },
+];
+---
+
+<section id="projects">
+    <div class="container">
+        <h2 class="reveal">Projets</h2>
+        <div class="projects-grid">
+            {
+                projects.map((project, idx) => (
+                    <div
+                        class="project-card reveal"
+                        style:set={`animation-delay: ${0.1 * idx}s`}
+                    >
+                        <h3>{project.title}</h3>
+                        <p class="project-desc">{project.description}</p>
+                        <div class="project-tags">
+                            {project.tags.map((tag) => (
+                                <span class="tag">{tag}</span>
+                            ))}
+                        </div>
+                        <a
+                            href={project.link}
+                            target="_blank"
+                            rel="noopener"
+                            class="project-link"
+                        >
+                            GitHub →
+                        </a>
+                    </div>
+                ))
+            }
+        </div>
+    </div>
+</section>
+
+<style>
+    .projects-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 1.5rem;
+    }
+    .project-card {
+        background: white;
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 1.5rem;
+        transition:
+            transform 0.2s,
+            box-shadow 0.2s;
+    }
+    .project-card:hover {
+        transform: translateY(-4px);
+        box-shadow: 0 12px 24px rgba(0, 0, 0, 0.05);
+    }
+    .project-card h3 {
+        font-size: 1.2rem;
+        margin-bottom: 0.5rem;
+    }
+    .project-desc {
+        color: var(--text-light);
+        font-size: 0.9rem;
+        margin-bottom: 1rem;
+    }
+    .project-tags {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+        margin-bottom: 1.2rem;
+    }
+    .project-link {
+        font-weight: 500;
+        font-size: 0.9rem;
+    }
+</style>

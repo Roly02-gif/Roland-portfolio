@@ -1,0 +1,66 @@
+---
+// Composant Header avec navigation
+const navItems = [
+    { href: "#about", label: "À propos" },
+    { href: "#skills", label: "Compétences" },
+    { href: "#experience", label: "Expérience" },
+    { href: "#projects", label: "Projets" },
+    { href: "#contact", label: "Contact" },
+];
+---
+
+<header>
+    <nav>
+        <div class="container nav-container">
+            <a href="/" class="logo">RK.</a>
+            <ul class="nav-links">
+                {
+                    navItems.map((item) => (
+                        <li>
+                            <a href={item.href}>{item.label}</a>
+                        </li>
+                    ))
+                }
+            </ul>
+        </div>
+    </nav>
+</header>
+
+<style>
+    nav {
+        padding: 1.5rem 0;
+        border-bottom: 1px solid var(--border);
+        background: var(--bg);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        backdrop-filter: blur(8px);
+    }
+    .nav-container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .logo {
+        font-weight: 700;
+        font-size: 1.5rem;
+        letter-spacing: -0.02em;
+    }
+    .nav-links {
+        display: flex;
+        gap: 2rem;
+        list-style: none;
+    }
+    .nav-links a {
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+    @media (max-width: 700px) {
+        .nav-links {
+            gap: 1rem;
+        }
+        .nav-links a {
+            font-size: 0.8rem;
+        }
+    }
+</style>
